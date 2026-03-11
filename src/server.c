@@ -21,6 +21,10 @@
 #include "consts.c"
 #include "vect.c"
 #include "exports.c"
+#include "rns_consts.c"
+#include "rns_ops.c"
+#include "rns_fp12.c"
+#include "rns_pairing.c"
 #ifndef __BLST_CGO__
 # include "rb_tree.c"
 #endif
